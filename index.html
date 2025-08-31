@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>العنوان ديال الصفحة</title>
+
+  <!-- Open Graph meta tags باش يبان العنوان والوصف والصورة -->
+  <meta property="og:title" content="العنوان الاول التجريبي">
+  <meta property="og:description" content="الوصف الاول التجريبي">
+  <meta property="og:image" content="https://i.postimg.cc/XNfSpc7B/20250831-135620.jpg"> <!-- رابط صورة مباشر -->
+  <meta property="og:url" content="https://abdol5nifri.github.io/zirfbone/"> <!-- رابط صفحتك على GitHub Pages -->
+  <meta property="og:type" content="website">
+
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f2f5;
+    }
+    .fb-btn {
+      background: #1877f2;
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .fb-btn:hover {
+      background: #145dbf;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- زر فيسبوك -->
+  <button class="fb-btn" onclick="shareOnFacebook()">شارك على فيسبوك</button>
+
+  <script>
+    function shareOnFacebook() {
+      const shareUrl = encodeURIComponent("https://abdol5nifri.github.io/zirfbone/"); // رابط صفحتك
+      window.open(
+        "https://www.facebook.com/sharer/sharer.php?u=" + shareUrl,
+        "facebook-share-dialog",
+        "width=800,height=600"
+      );
+    }
+  </script>
+
+</body>
+</html>
